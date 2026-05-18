@@ -439,6 +439,11 @@ export type FunctionComponent<P = unknown> = {
 // @internal (undocumented)
 export const _getAsyncLocalStorage: () => (new <T>() => AsyncLocalStorage<T>) | undefined;
 
+// @internal (undocumented)
+export const _getCapturesObj: () => {
+    _: Readonly<unknown[]> | null;
+};
+
 // @public
 export const getClientManifest: () => ServerQwikManifest | undefined;
 

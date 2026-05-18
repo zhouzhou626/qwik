@@ -1,6 +1,6 @@
 ---
 source: packages/optimizer/core/src/test.rs
-assertion_line: 5219
+assertion_line: 5405
 expression: output
 ---
 ==INPUT==
@@ -120,15 +120,16 @@ Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"ma
 */
 ============================= test.tsx_FieldInput_component_input_q_e_input_wqR1xEjZjf4.js (ENTRY POINT)==
 
-import { _captures } from "@qwik.dev/core";
+import { _getCapturesObj } from "@qwik.dev/core";
 //
+const _qwik_captures = _getCapturesObj();
 export const FieldInput_component_input_q_e_input_wqR1xEjZjf4 = (ev, el)=>{
-    const input = _captures[0];
+    let input = _qwik_captures._[0];
     input.value = el.value;
 };
 
 
-Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;gEAYO,CAAC,IAAI;;IACR,MAAM,KAAK,GAAG,GAAG,KAAK\"}")
+Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;;gEAYO,CAAC,IAAI;;IACR,MAAM,KAAK,GAAG,GAAG,KAAK\"}")
 /*
 {
   "origin": "test.tsx",

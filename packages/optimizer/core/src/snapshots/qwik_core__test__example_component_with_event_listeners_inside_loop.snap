@@ -117,15 +117,16 @@ export const App = /*#__PURE__*/ componentQrl(q_App_component_ckEPmXZlub0);
 Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;;;;AAEA,OAAO,MAAM,oBAAM,0CA+FZ\"}")
 ============================= test.tsx_App_component_loopForIn_span_q_e_click_adzBGickx1U.js (ENTRY POINT)==
 
-import { _captures } from "@qwik.dev/core";
+import { _getCapturesObj } from "@qwik.dev/core";
 //
+const _qwik_captures = _getCapturesObj();
 export const App_component_loopForIn_span_q_e_click_adzBGickx1U = (_, _1, key)=>{
-    const cart = _captures[0], results = _captures[1];
+    let cart = _qwik_captures._[0], results = _qwik_captures._[1];
     cart.push(results[key]);
 };
 
 
-Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;kEAmDwB,QAHL;;IAIH,KAAK,IAAI,CAAC,OAAO,CAAC,IAAI\"}")
+Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;;kEAmDwB,QAHL;;IAIH,KAAK,IAAI,CAAC,OAAO,CAAC,IAAI\"}")
 /*
 {
   "origin": "test.tsx",
@@ -157,15 +158,16 @@ Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"ma
 */
 ============================= test.tsx_App_component_loopWhile_span_q_e_click_05kCMrZVn5E.js (ENTRY POINT)==
 
-import { _captures } from "@qwik.dev/core";
+import { _getCapturesObj } from "@qwik.dev/core";
 //
+const _qwik_captures = _getCapturesObj();
 export const App_component_loopWhile_span_q_e_click_05kCMrZVn5E = (_, _1, i)=>{
-    const cart = _captures[0], results = _captures[1];
+    let cart = _qwik_captures._[0], results = _qwik_captures._[1];
     cart.push(results[i]);
 };
 
 
-Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;kEAmEwB,QAHT;;IAIC,KAAK,IAAI,CAAC,OAAO,CAAC,EAAE\"}")
+Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;;kEAmEwB,QAHT;;IAIC,KAAK,IAAI,CAAC,OAAO,CAAC,EAAE\"}")
 /*
 {
   "origin": "test.tsx",
@@ -197,15 +199,16 @@ Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"ma
 */
 ============================= test.tsx_App_component_loopForOf_span_q_e_click_zlNGHYu926I.js (ENTRY POINT)==
 
-import { _captures } from "@qwik.dev/core";
+import { _getCapturesObj } from "@qwik.dev/core";
 //
+const _qwik_captures = _getCapturesObj();
 export const App_component_loopForOf_span_q_e_click_zlNGHYu926I = (_, _1, item)=>{
-    const cart = _captures[0];
+    let cart = _qwik_captures._[0];
     cart.push(item);
 };
 
 
-Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;kEAoCwB,QAHL;;IAIH,KAAK,IAAI,CAAC\"}")
+Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;;kEAoCwB,QAHL;;IAIH,KAAK,IAAI,CAAC\"}")
 /*
 {
   "origin": "test.tsx",
@@ -368,15 +371,16 @@ Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"ma
 */
 ============================= test.tsx_App_component_loopForI_span_q_e_click_PbCYbPM6etI.js (ENTRY POINT)==
 
-import { _captures } from "@qwik.dev/core";
+import { _getCapturesObj } from "@qwik.dev/core";
 //
+const _qwik_captures = _getCapturesObj();
 export const App_component_loopForI_span_q_e_click_PbCYbPM6etI = (_, _1, i)=>{
-    const cart = _captures[0], results = _captures[1];
+    let cart = _qwik_captures._[0], results = _qwik_captures._[1];
     cart.push(results[i]);
 };
 
 
-Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;iEAqBwB,QAHP;;IAID,KAAK,IAAI,CAAC,OAAO,CAAC,EAAE\"}")
+Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;;iEAqBwB,QAHP;;IAID,KAAK,IAAI,CAAC,OAAO,CAAC,EAAE\"}")
 /*
 {
   "origin": "test.tsx",
@@ -408,15 +412,16 @@ Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"ma
 */
 ============================= test.tsx_App_component_div_button_q_e_click_UB6Fs5a3bd8.js (ENTRY POINT)==
 
-import { _captures } from "@qwik.dev/core";
+import { _getCapturesObj } from "@qwik.dev/core";
 //
+const _qwik_captures = _getCapturesObj();
 export const App_component_div_button_q_e_click_UB6Fs5a3bd8 = (_, _1, item)=>{
-    const cart = _captures[0];
+    let cart = _qwik_captures._[0];
     cart.push(item);
 };
 
 
-Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;8DAmFwB,QAHM;;IAId,KAAK,IAAI,CAAC\"}")
+Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;;8DAmFwB,QAHM;;IAId,KAAK,IAAI,CAAC\"}")
 /*
 {
   "origin": "test.tsx",
@@ -447,15 +452,16 @@ Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"ma
 */
 ============================= test.tsx_App_component_loopArrowFn_span_q_e_click_Wau7C836nf0.js (ENTRY POINT)==
 
-import { _captures } from "@qwik.dev/core";
+import { _getCapturesObj } from "@qwik.dev/core";
 //
+const _qwik_captures = _getCapturesObj();
 export const App_component_loopArrowFn_span_q_e_click_Wau7C836nf0 = (_, _1, item)=>{
-    const cart = _captures[0];
+    let cart = _qwik_captures._[0];
     cart.push(item);
 };
 
 
-Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;oEAQsB,QAFM;;IAGd,KAAK,IAAI,CAAC\"}")
+Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;;oEAQsB,QAFM;;IAGd,KAAK,IAAI,CAAC\"}")
 /*
 {
   "origin": "test.tsx",

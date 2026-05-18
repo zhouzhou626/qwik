@@ -199,17 +199,18 @@ Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"ma
 */
 ============================= test.tsx_Input_component_useTask_Sbgs9Wtfkt0.js (ENTRY POINT)==
 
-import { _captures } from "@qwik.dev/core";
+import { _getCapturesObj } from "@qwik.dev/core";
 //
+const _qwik_captures = _getCapturesObj();
 export const Input_component_useTask_Sbgs9Wtfkt0 = ({ track })=>{
-    const props = _captures[0];
+    let props = _qwik_captures._[0];
     track(()=>props.error);
     track(()=>props.error2);
     track(()=>props.error3);
 };
 
 
-Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;mDAMa,CAAC,EAAE,KAAK,EAAE;;IAClB,MAAM,IAAM,MAAM,KAAK;IACvB,MAAM,IAAM,MAAM,MAAM;IACxB,MAAM,IAAM,MAAM,MAAM\"}")
+Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;;mDAMa,CAAC,EAAE,KAAK,EAAE;;IAClB,MAAM,IAAM,MAAM,KAAK;IACvB,MAAM,IAAM,MAAM,MAAM;IACxB,MAAM,IAAM,MAAM,MAAM\"}")
 /*
 {
   "origin": "test.tsx",

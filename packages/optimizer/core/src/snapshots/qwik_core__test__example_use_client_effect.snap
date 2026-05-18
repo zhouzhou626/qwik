@@ -33,10 +33,11 @@ export const Child = component$(() => {
 
 ============================= test.tsx_Child_component_useBrowserVisibleTask_0IGFPOyJmQA.js (ENTRY POINT)==
 
-import { _captures } from "@qwik.dev/core";
+import { _getCapturesObj } from "@qwik.dev/core";
 //
+const _qwik_captures = _getCapturesObj();
 export const Child_component_useBrowserVisibleTask_0IGFPOyJmQA = ()=>{
-    const state = _captures[0];
+    let state = _qwik_captures._[0];
     const timer = setInterval(()=>{
         state.count++;
     }, 1000);
@@ -46,7 +47,7 @@ export const Child_component_useBrowserVisibleTask_0IGFPOyJmQA = ()=>{
 };
 
 
-Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;iEASwB;;IACtB,MAAM,QAAQ,YAAY;QAC1B,MAAM,KAAK;IACX,GAAG;IACH,OAAO;QACP,cAAc;IACd\"}")
+Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;;iEASwB;;IACtB,MAAM,QAAQ,YAAY;QAC1B,MAAM,KAAK;IACX,GAAG;IACH,OAAO;QACP,cAAc;IACd\"}")
 /*
 {
   "origin": "test.tsx",

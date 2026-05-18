@@ -102,18 +102,19 @@ Some("{\"version\":3,\"sources\":[],\"names\":[],\"mappings\":\"\"}")
 */
 ============================= test.tsx_Parent_component_useTask_gDH1EtUWqBU.js (ENTRY POINT)==
 
-import { _captures } from "@qwik.dev/core";
+import { _getCapturesObj } from "@qwik.dev/core";
 import mongo from "mongodb";
 import redis from "redis";
 //
+const _qwik_captures = _getCapturesObj();
 export const s_gDH1EtUWqBU = async ()=>{
-    const state = _captures[0];
+    let state = _qwik_captures._[0];
     state.text = await mongo.users();
     redis.set(state.text);
 };
 
 
-Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;;;6BAaU;;IAER,MAAM,IAAI,GAAG,MAAM,MAAM,KAAK;IAC9B,MAAM,GAAG,CAAC,MAAM,IAAI\"}")
+Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;;;;6BAaU;;IAER,MAAM,IAAI,GAAG,MAAM,MAAM,KAAK;IAC9B,MAAM,GAAG,CAAC,MAAM,IAAI\"}")
 /*
 {
   "origin": "test.tsx",

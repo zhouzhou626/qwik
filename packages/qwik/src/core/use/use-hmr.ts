@@ -1,6 +1,6 @@
 import { getDomContainer } from '../client/dom-container';
 import {
-  _captures,
+  _getCapturesObj,
   deserializeCaptures,
   setCaptures,
   type QRLInternal,
@@ -39,7 +39,7 @@ export const _hmr = function (
     const container = getDomContainer(element);
     setCaptures(deserializeCaptures(container, this));
   }
-  const host = _captures![0] as VNode;
+  const host = _getCapturesObj()._![0] as VNode;
   const container = getDomContainer(element);
   markVNodeDirty(container, host, ChoreBits.COMPONENT);
   // Mark HMR as handled

@@ -23,21 +23,23 @@ expression: output
 import { _restProps } from "@qwik.dev/core";
 import { componentQrl } from "@qwik.dev/core";
 import { useComputedQrl } from "@qwik.dev/core";
-import { _captures } from "@qwik.dev/core";
+import { _getCapturesObj } from "@qwik.dev/core";
 import { _noopQrl } from "@qwik.dev/core";
 import { useTaskQrl } from "@qwik.dev/core";
+//
+const _qwik_captures = _getCapturesObj();
 //
 const q_test_component_LUXeXe0DQrg = /*#__PURE__*/ _noopQrl("test_component_LUXeXe0DQrg");
 const q_test_component_useComputed_PYU291PvidQ = /*#__PURE__*/ _noopQrl("test_component_useComputed_PYU291PvidQ");
 const q_test_component_useTask_jewzFYh3XmQ = /*#__PURE__*/ _noopQrl("test_component_useTask_jewzFYh3XmQ");
 //
 const test_component_useComputed_PYU291PvidQ = ()=>{
-    const _rawProps = _captures[0];
+    let _rawProps = _qwik_captures._[0];
     return _rawProps.color;
 };
 q_test_component_useComputed_PYU291PvidQ.s(test_component_useComputed_PYU291PvidQ);
 const test_component_useTask_jewzFYh3XmQ = ()=>{
-    const props = _captures[0];
+    let props = _qwik_captures._[0];
     props.checked;
 };
 q_test_component_useTask_jewzFYh3XmQ.s(test_component_useTask_jewzFYh3XmQ);
@@ -57,7 +59,7 @@ q_test_component_LUXeXe0DQrg.s(test_component_LUXeXe0DQrg);
 export default /*#__PURE__*/ componentQrl(q_test_component_LUXeXe0DQrg);
 
 
-Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;;;;;;;;;;+CAIe;;qBADgB;;;2CAGpB;;IACR,MAAM,OAAO;;;mCAJY;;;;IAC1B;;;IAEA;;;IAIA,OAAO;AACP;;AARA,6BAAe,2CAQb\"}")
+Some("{\"version\":3,\"sources\":[\"/user/qwik/src/test.tsx\"],\"names\":[],\"mappings\":\";;;;;;;;;;;;;+CAIe;;qBADgB;;;2CAGpB;;IACR,MAAM,OAAO;;;mCAJY;;;;IAC1B;;;IAEA;;;IAIA,OAAO;AACP;;AARA,6BAAe,2CAQb\"}")
 == DIAGNOSTICS ==
 
 []

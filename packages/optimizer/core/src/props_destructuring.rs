@@ -52,6 +52,17 @@ macro_rules! id_eq {
 	};
 }
 
+fn is_capture_read(member: &ast::MemberExpr) -> bool {
+	if matches!(&member.obj, box ast::Expr::Ident(id) if id.sym == *_CAPTURES) {
+		return true;
+	}
+	matches!(
+		&member.obj,
+		box ast::Expr::Member(obj)
+			if matches!(&obj.prop, ast::MemberProp::Ident(prop) if prop.sym.as_ref() == "_")
+	)
+}
+
 enum TransformInit {
 	Keep,
 	Remove,
@@ -95,8 +106,7 @@ impl<'a> PropsDestructuring<'a> {
 				var.decls.iter().any(|decl| {
 					matches!(
 						&decl.init,
-						Some(box ast::Expr::Member(m))
-							if matches!(&m.obj, box ast::Expr::Ident(id) if id.sym == *_CAPTURES)
+						Some(box ast::Expr::Member(m)) if is_capture_read(m)
 					)
 				})
 			} else {

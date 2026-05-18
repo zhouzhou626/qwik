@@ -1,7 +1,7 @@
 import { _getQContainerElement } from '../client/dom-container';
 import { isDev } from '@qwik.dev/core/build';
 import { assertDefined } from '../shared/error/assert';
-import { _captures } from '../shared/qrl/qrl-class';
+import { _getCapturesObj } from '../shared/qrl/qrl-class';
 
 // <docs markdown="../readme.md#useLexicalScope">
 // !!DO NOT EDIT THIS COMMENT DIRECTLY!!!
@@ -19,6 +19,7 @@ import { _captures } from '../shared/qrl/qrl-class';
  */
 // </docs>
 export const useLexicalScope = <VARS extends any[]>(): VARS => {
-  isDev && assertDefined(_captures, 'invoke: captures must be defined for useLexicalScope()');
-  return _captures as VARS;
+  const captures = _getCapturesObj()._;
+  isDev && assertDefined(captures, 'invoke: captures must be defined for useLexicalScope()');
+  return captures as VARS;
 };
